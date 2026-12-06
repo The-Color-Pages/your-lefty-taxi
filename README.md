@@ -20,6 +20,7 @@ This is a pre-release. Found something odd? [Report a bug](https://github.com/ga
 | Receipt: back to the garage | B | X |
 | Accelerate and drive straight | Hold A | Hold Z |
 | Ease off and take the next available left | Release A | Release Z |
+| Swing onto an orange arc to the right | Tap or hold B | Tap or hold X |
 | Toggle the music and effects | Select | P |
 
 Before each run you sign in at the garage. Enter three initials, pick one of the three Lefty RX models, pick one of its three factory colors and give its screwdriver dial up to three clicks either way. The garage remembers your choice, and the receipt signs the best fare with the initials of the driver who set it.
@@ -48,20 +49,32 @@ The garage hides cars that break the left-only rule. A locked car never appears 
 
 ## The city
 
-The city is 1024×1024 pixels, sixteen times the old port district, and the screen scrolls through it in every direction. Ten stops are spread across six districts: RECORDS, DINER, PIER, CINEMA, GARDEN, STATION, LOOKOUT, STADIUM, FERRY and MUSEUM. [Full city map](media/city-map.png)
+The city is 1024×1024 pixels, sixteen times the old port district, and the screen scrolls through it in every direction. Sixteen stops are spread across seven districts: RECORDS, DINER, PIER, CINEMA, GARDEN, STATION, LOOKOUT, STADIUM, FERRY, MUSEUM, CHAPEL, ELM ST, TRAIL, PARK, SCHOOL and OAK AVE. [Full city map](media/city.png)
 
-- **Downtown** is a broken grid with T-junctions and a dogleg through the market.
+- **Downtown** is a broken grid with T-junctions and a straight run under the Skyway through the market.
 - **The Skyway** is an elevated ring road above downtown and the park. Ramps on both sides let you get on and off whichever way round you are going. Streets run underneath it, and the deck hides the cab while you are below.
 - **The broken Skyway** is an unfinished spur that stops in mid-air over the river bend. Hit it flat out and you fly across to the far bank.
 - **The river jump** on the east side is a gap in the road between two lips. You need speed to clear it. Arrive too slow and the cab stops at the edge.
 - **The corkscrew** in the docks climbs a ramp, loops back over its own road and comes down again.
-- **The hills** are a set of switchbacks up to the lookout, with an express road straight down the middle.
-- **The park** has S-bends, cut-throughs and a road that runs under the Skyway.
+- **The Heights** is a hill district of switchbacks climbing terrace by terrace to the lookout, with an express road straight up the middle. Houses line every terrace street, behind front yards, and stone retaining walls hold each terrace above the one below. The CHAPEL and ELM ST are on the way up, and the TRAIL starts in the woods on the summit above the sea. The whole district stands on a cliff above downtown.
+- **Parkside** is the old park, now a neighbourhood: a square park with a fountain (PARK), the SCHOOL and its playing field, and OAK AVE, among streets of houses. The hairpins, cut-throughs and the road under the Skyway are still there.
 - **The docks** have piers that dead-end at the sea and a rail line you cross at level crossings.
+
+**Orange arcs.** The cab never turns right on a plain corner. Every right-hand bend in the city is a wide, sweeping arc with orange barriers, and the kerbs and centre line turn orange as you approach one. Where the road only goes one way, the cab follows the arc by itself, whichever way you are going. Where an arc peels off a road that also carries on straight, it is a turnoff: hold A to drive past it, or tap B just before it to swing right onto it. Four turnoffs give shortcuts in the park, the hills and the docks. Driven the other way, a turnoff is an ordinary left.
+
+![Swinging onto an orange turnoff with B](media/arc-turnoff.gif)
+
+![Following an orange hairpin](media/arc-hairpin.gif)
 
 The cab always keeps to the right-hand lane, like the traffic. Cones and oil slicks spill across both lanes: lift off before you reach them to pick your way past. Clip cones and you lose speed. Oil cuts your grip and your throttle for a moment. Four vans and buses work loops around the city, and when one falls far behind it reappears just ahead of you.
 
-Every junction in the city is checked so that every stop can be reached from every street using only lefts, straights and dead-end U-turns.
+**Hills.** Uphill the engine pulls half as hard and runs out of breath short of its top speed, so the cab slows on every climb. Downhill gravity lets it run a little faster than flat out, and off the throttle it keeps rolling. Climbing roads are striped and shaded to match the banks beside them: slopes that face the sun are pale, the others dark. Where a road rises over a hump, the pale band across it is a crest. Take one at speed and the cab leaves the ground for a moment (AIR TIME, +$2), its shadow on the road below, while traffic and cones pass underneath.
+
+![Climbing the Heights](media/heights-climb.gif)
+
+![Air time over a crest](media/crest-hop.gif)
+
+Every junction in the city is checked so that every stop can be reached from every street using only lefts, straights, orange arcs and dead-end U-turns.
 
 ![The corkscrew in the docks](media/corkscrew.gif)
 
