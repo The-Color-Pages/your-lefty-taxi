@@ -18,9 +18,11 @@ This is a pre-release. Found something odd? [Report a bug](https://github.com/ga
 | Garage: change a letter, car, color or dial | D-pad | Arrow keys |
 | Garage: confirm or go back a step | A / B | Z / X |
 | Receipt: back to the garage | B | X |
+| Paused: call the hand to lift a stuck cab back to the main road | A | Z |
 | Accelerate and drive straight | Hold A | Hold Z |
 | Ease off and take the next available left | Release A | Release Z |
 | Swing onto an orange arc to the right | Tap or hold B | Tap or hold X |
+| Pull out into the other lane to overtake | Hold the D-pad (any direction) | Hold an arrow key |
 | Toggle the music and effects | Select | P |
 
 Before each run you sign in at the garage. Enter three initials, pick one of the three Lefty RX models, pick one of its three factory colors and give its screwdriver dial up to three clicks either way. The garage remembers your choice, and the receipt signs the best fare with the initials of the driver who set it.
@@ -31,9 +33,25 @@ Tap the throttle a few times as you pull away, then hold it once the tires catch
 
 Each stop is marked by a stack of three glowing rings. Drive into the rings where the rider is waving to pick them up, then into the rings at their destination to collect the fare. An arrow circles the cab and points at the next stop: the rider until they are aboard, then the drop-off. The arrow and the rings share one color that runs from green through yellow to red as time runs out. On the way to a rider it follows the shift clock (green above 40 seconds, red at 10). Once the rider is aboard it follows their tip, which counts down from the moment they get in, and the arrow throbs when the tip is nearly gone. Inside the rings, letting go of the trigger brakes instead of turning, so the cab rolls into the stop even at a junction. The camera runs ahead of the cab as it picks up speed, up to 48 pixels flat out, so the next junction comes into view in time to choose, and it glides back over the cab when you slow for a left. The tail lamps glow whenever you are off the throttle. Every shift starts with 99 seconds. Each delivery adds time, and long left-only routes pay more. At a dead end or a pier, release the trigger to turn around.
 
+**Minimap.** The right-hand end of the dashboard is a live map of the 512×512 pixels of city around the cab, north up, one dot for every road square. Roads are grey and water is slate. The cream arrowhead in the middle is your cab, pointing the way you are driving, and the blinking cream ring is the next stop. While the stop is off the map, a blinking pip on the map's frame shows which side it is on. Use it to see the streets beyond the screen and plan a left-only way round to the stop.
+
+![The minimap in the dashboard](media/minimap.png)
+
+**Stuck? Call the hand.** If you get yourself wedged somewhere, press Start and then A. A giant hand reaches down out of the sky, picks the cab up and carries it off, then sets it down on the main road (the boulevard every shift starts on), at the junction nearest where you were, facing east. The clock stops while the hand is out, and your rider, fare and money stay as they were.
+
+![The hand lifting a stuck cab back to the main road](media/hand-reset.gif)
+
+**Overtaking.** Vans and buses potter along at half your top speed or less. Hold the D-pad, any direction, and the cab pulls out across the centre line into the oncoming lane; let go and it tucks back into the right-hand lane. You can't hit the car you are passing, but anything coming the other way can hit you head-on, so pull out where you can see the road ahead. The cab stays in its lane on the orange arcs.
+
+![Overtaking a slow van](media/overtake.gif)
+
+**Top five fares.** The cartridge keeps the five best shifts, each signed with the driver's initials and car. The receipt turns over every few seconds between the meter and the table, with this shift's line in gold, and a shift that makes the table says so at the top of the receipt (NO.2 TOP FARE).
+
+![The top five fares on the receipt](media/top-fares.png)
+
 ## Secret cars
 
-The garage hides cars that break the left-only rule. A locked car never appears in the car list.
+The garage hides cars that break the left-only rule, and a sticker sheet. A locked car never appears in the car list.
 
 - **Righty Cruiser**: a long, finned convertible cab in yellow, cherry or mint, with a checker band down each side. It drives like the others, but it can also turn right: hold B, or tap it just before a junction, to take the next right. Its screwdriver dial sets the suspension, from soft (big slides) to firm (twitchy). To unlock it, earn $1,000 in one shift, or tap Right three times on the title screen. The unlock is saved on the cartridge.
 
@@ -46,6 +64,10 @@ The garage hides cars that break the left-only rule. A locked car never appears 
 ![The Comet in the garage](media/garage-comet.png)
 
 ![A rocket hop over a van](media/rocket-hop.gif)
+
+- **Lefty RX sticker sheet**: the box-art decals for the plain Lefty RX, a racing stripe nose to tail and a race number on each door: blue on red no. 75, yellow on blue no. 65, white on gold no. 58. Once you have it, the RX's color list in the garage runs on through the three colors again wearing the stickers, and the stripe shows on the car from above. To win it, finish 10 rides in one shift, or tap Left three times on the title screen.
+
+![The Lefty RX wearing its sticker sheet](media/garage-stickers.png)
 
 ## The city
 
@@ -66,13 +88,17 @@ The city is 1024×1024 pixels, sixteen times the old port district, and the scre
 
 ![Following an orange hairpin](media/arc-hairpin.gif)
 
-The cab always keeps to the right-hand lane, like the traffic. Cones and oil slicks spill across both lanes: lift off before you reach them to pick your way past. Clip cones and you lose speed. Oil cuts your grip and your throttle for a moment. Four vans and buses work loops around the city, and when one falls far behind it reappears just ahead of you.
+The cab keeps to the right-hand lane, like the traffic, unless you hold the D-pad to overtake. Cones and oil slicks spill across both lanes: lift off before you reach them to pick your way past. Clip cones and you lose speed. Oil cuts your grip and your throttle for a moment. Four vans and buses work loops around the city, and when one falls far behind it reappears just ahead of you.
 
 **Hills.** Uphill the engine pulls half as hard and runs out of breath short of its top speed, so the cab slows on every climb. Downhill gravity lets it run a little faster than flat out, and off the throttle it keeps rolling. Climbing roads are striped and shaded to match the banks beside them: slopes that face the sun are pale, the others dark. Where a road rises over a hump, the pale band across it is a crest. Take one at speed and the cab leaves the ground for a moment (AIR TIME, +$2), its shadow on the road below, while traffic and cones pass underneath.
 
 ![Climbing the Heights](media/heights-climb.gif)
 
 ![Air time over a crest](media/crest-hop.gif)
+
+**One-way streets.** A street that would carry you to a junction you could only leave by turning right is one-way, the other way. White arrows on the road show which way it runs, and a white bar closes the end you may not drive in from. Hold A at that end and the cab stops with NO ENTRY; lift to turn round. Lift at a junction where the left is a one-way street coming at you and the cab carries straight on (ONE WAY STREET). The Righty Cruiser can take rights, so it may drive the one-way streets either way. Today that is the road from the FERRY down through the docks to the harbour front, which runs north only.
+
+![Driving past the closed end of the one-way street](media/one-way.gif)
 
 Every junction in the city is checked so that every stop can be reached from every street using only lefts, straights, orange arcs and dead-end U-turns.
 
