@@ -146,4 +146,6 @@ The dial is saved with your car.
 
 ## License
 
-Lefty Taxi is free to play, share and remix for noncommercial use: the code uses PolyForm Noncommercial 1.0.0 and the art and music use CC BY-NC 4.0. See [LICENSE](LICENSE). GB Studio and the other upstream parts keep their own licenses, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Gregory Stevens created Lefty Taxi. The [MIT License](LICENSE) covers all original work in Lefty Taxi, including the source and compiled code, tools, city map, artwork, music, text, screenshots and documentation.
+
+[Third-party components](THIRD_PARTY_NOTICES.md) retain their own licenses.

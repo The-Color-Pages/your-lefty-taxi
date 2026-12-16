@@ -1,19 +1,21 @@
-Lefty Taxi licenses
+MIT License
 
-Original software
-The original game code, generators, test tools and their compiled form in the
-ROM use the PolyForm Noncommercial License 1.0.0.
-See licenses/PolyForm-Noncommercial-1.0.0.md.
+Copyright (c) 2026 The Color Pages
 
-Original game content
-The original artwork, city map, cars, music, game text, screenshots and
-documentation use Creative Commons Attribution-NonCommercial 4.0 International
-(CC BY-NC 4.0). This includes the game content embedded in the source and ROM.
-See licenses/CC-BY-NC-4.0.txt.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-The original author is Gregory Stevens and can be contacted through the Lefty Taxi repository for attribution.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Third-party components
-The GB Studio starter material and runtime components in the ROM keep
-their upstream licenses. See THIRD_PARTY_NOTICES.md and its referenced
-license files for their scope and terms.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
