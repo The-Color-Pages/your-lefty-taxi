@@ -5,7 +5,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Lefty Taxi</title>
+    <title>Lefty Taxi · Beta 3.1</title>
     <meta name="author" content="Greg Stevens" />
     <style type="text/css"> body { background-color:#202850; }</style>
     
@@ -13,6 +13,13 @@
   <body>
     <div id="game">
       <canvas id="mainCanvas" width="256" height="224">No Canvas Support</canvas>
+<aside id="keys" aria-label="Keyboard controls">
+  <span><kbd>Enter</kbd> Start</span>
+  <span><kbd>Z</kbd> A</span>
+  <span><kbd>X</kbd> B</span>
+  <span><kbd>Arrows</kbd> D-pad</span>
+  <span><kbd>P</kbd> Sound</span>
+</aside>
     </div>
     <div id="controller">
       <div id="controller_dpad">
@@ -29,4 +36,26 @@
     <script src="js/binjgb.js"></script>
     <script src="js/script.js"></script>
     <script src="js/debugger.js"></script>
+<script>
+(() => {
+  const game = document.getElementById("game");
+  const lcd = document.getElementById("mainCanvas");
+  const pad = document.getElementById("controller");
+  const keys = document.getElementById("keys");
+  function fit() {
+    game.classList.toggle("keyboard", !pad.offsetWidth);
+    if (pad.offsetWidth) return;
+    const height = Math.max(1, game.clientHeight - keys.offsetHeight - 24);
+    const scale = Math.min(game.clientWidth / lcd.width, height / lcd.height);
+    const pixels = scale * devicePixelRatio;
+    // Use whole physical pixels for even scrolling, except in tiny windows.
+    const zoom = pixels >= 3 ? Math.floor(pixels) / devicePixelRatio : scale;
+    game.style.setProperty("--lcd-width", lcd.width * zoom + "px");
+  }
+  const observer = new ResizeObserver(fit);
+  observer.observe(game);
+  observer.observe(pad);
+  fit();
+})();
+</script>
 </body>

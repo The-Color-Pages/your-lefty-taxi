@@ -365,3 +365,40 @@ body {
 #debug button:active {
   background: #ddd;
 }
+
+html body { background-color: #0b1322; }
+#game.keyboard {
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  gap: 12px;
+}
+#game.keyboard canvas {
+  width: var(--lcd-width) !important;
+  height: auto !important;
+  max-width: 100%;
+  image-rendering: pixelated;
+  outline: 1px solid #35475a;
+}
+#keys { display: none; }
+.keyboard #keys {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px clamp(10px, 3vw, 26px);
+  padding: 0 6px 2px;
+  color: #f8e7b6;
+  font: 600 clamp(12px, 2.8vw, 15px)/1.2 system-ui, sans-serif;
+}
+#keys span { display: flex; align-items: center; gap: 6px; }
+#keys kbd {
+  padding: 0 6px;
+  min-width: 12px;
+  border-radius: 4px;
+  background: #f8e7b6;
+  box-shadow: 0 2px #b69967;
+  color: #172239;
+  font: bold 1em/22px ui-monospace, monospace;
+  text-align: center;
+}
+#keys span:first-child kbd { background: #ffc55d; box-shadow: 0 2px #87542f; }
