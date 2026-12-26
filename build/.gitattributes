@@ -1,0 +1,5 @@
+*.html binary linguist-generated=true
+*.gbc binary
+*.pocket binary
+*.zip binary
+SHA256SUMS.txt text eol=lf
